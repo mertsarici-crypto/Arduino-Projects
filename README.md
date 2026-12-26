@@ -1,8 +1,8 @@
-# MY ARDUINO PROJECTS
+# MY ELECTRONIC PROJECTS
 
-Name: Mert Sarici
-Age: 15 years old, sophomore
-Welcome to my collection of electronics/microcontroller projects!
+## About Me
+1. Name: Mert Sarici
+2. Age: 15 years old
 
 ## I'm a student in high school who is interested mainly in
 1. Electrical Engineering
