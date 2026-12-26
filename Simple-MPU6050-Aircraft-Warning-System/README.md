@@ -1,4 +1,5 @@
 # Simple Aircraft Warning System (MPU 6050)
+![Aircraft Warning System](aircraft-warning-project.jpg.jpeg)
 
 ## This is to learn about:
 1. Pitch, Roll, and Yaw
